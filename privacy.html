@@ -2,8 +2,10 @@
 <title>Privacy · Reframe Capture and Reframe Import</title>
 <style>body{max-width:680px;margin:6vh auto;padding:0 24px 64px;background:#151719;color:#cbd0d6;font:17px/1.65 system-ui}h1,h2{color:#fff;line-height:1.15;letter-spacing:-.035em}h2{margin-top:2em;font-size:22px}a{color:#86edc4}small{color:#afb9b9}</style>
 <a href="./">Reframe Capture</a>
-<h1>Privacy for Chrome and Figma</h1><small>Effective December 18, 2026</small>
+<h1>Privacy for Mac, Chrome and Figma</h1><small>Effective December 18, 2026</small>
 <p>Reframe Capture for Chrome turns a page you choose into a design capture. Reframe Import brings designs into a Figma file you choose. Reframe does not sell capture data, use it for advertising or send it to a Reframe cloud service.</p>
+<h2>When you activate Reframe for Mac</h2>
+<p>Reframe sends a hash of the invitation key and a hashed Mac identifier to reframe-api.accexafrica.com over HTTPS. The service stores the license binding, token hash, activation and verification times and revocation status. The Mac keeps an access token in Keychain. Reframe sends the token and hashed device identifier when checking access at launch and every six hours while open. These requests do not include project or capture content.</p>
 <h2>When you open the Chrome extension</h2>
 <p>Reframe reads the active tab’s address and checks for saved menu states. It uses the site and a hash of the route to look for matching captures in the open Mac project. Chrome native messaging connects to Reframe Capture on your computer. The app can return project and capture names and IDs. A preference for automatic JavaScript menu capture is stored in the extension.</p>
 <h2>When you capture a page</h2>

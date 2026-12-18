@@ -6,10 +6,16 @@ Turn a website into editable layers on a local canvas, then send your work to Fi
 
 [Download the latest Mac installer](https://github.com/Reframe-C/reframe-downloads/releases/latest/download/Reframe-Capture.dmg). GitHub's automatic source archives contain this page only.
 
+## Before installing or upgrading to 0.39.0
+
+**A Reframe license key and an internet connection are required for activation.** Each key covers one Mac for 21 days from first activation. If you already have a license, use the same Mac and connect once to migrate it. Upgrading does not extend your license. If you do not have a key, contact the person who invited you before upgrading.
+
+Reframe checks access at launch and every six hours while open. Offline access lasts up to 72 hours after the last successful check, within the original term. Your local projects remain on disk when access expires. Keep your key private.
+
 ## Installation
 
-1. Open the DMG and drag Reframe Capture to Applications. Eject the disk image.
-2. Open Reframe Capture from Applications. Choose **Continue to workspace** to start without connecting other apps.
+1. Quit Reframe and back up your projects before upgrading. Open the DMG and drag Reframe Capture to Applications. Replace the existing app if prompted. Eject the disk image.
+2. Open Reframe Capture from Applications. Enter your key if prompted. Open a web project or create one from the dashboard.
 3. For Chrome, remove any older unpacked Reframe extension first. In Reframe open **Integrations → Google Chrome → Prepare folder → Copy path**. In Chrome Extensions enable Developer mode and select **Load unpacked**. Press **⇧⌘G**, paste the path, press Return and select the folder. Open a web project and click the extension on a website to verify its name. If you move the app, use **Repair connection**.
 4. For Figma Desktop, follow the setup guide below.
 
