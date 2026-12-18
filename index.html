@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reframe Capture for Mac</title>
+<style>
+*{box-sizing:border-box}body{background:#121416;color:#f5f6f5;margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1120px;margin:auto;padding:0 5%}nav,header,footer{display:flex;align-items:center;justify-content:space-between;gap:20px}nav{height:90px;border-bottom:1px solid #303538}b{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.6px}a{color:#88efcb;text-underline-offset:4px}header{padding:90px 0;gap:6%}h1{font-size:clamp(46px,5.4vw,76px);letter-spacing:-.065em;line-height:1.02;margin:0}p,footer{color:#afb9b9}p{max-width:410px;margin:20px 0 30px}img{width:48%;border-radius:22px;background:#151b1e;padding:65px 0;border:1px solid #33413e}small{display:block;color:#b8c5c2;margin-top:16px}#download{background:#82f0c5;color:#112c23;padding:14px 22px;border-radius:11px;font-weight:620;display:inline-block;text-decoration:none}#download:hover{background:#adffde}footer{border-top:1px solid #303538;padding:24px 0;font-size:14px}
+@media(max-width:760px){header{align-items:start;flex-direction:column;padding:46px 0;gap:34px}img{width:100%;padding:24px 0}nav,footer{font-size:13px}b{font-size:16px}}
+</style>
+<main><nav><b><svg width="32" height="32" viewBox="-25 -25 50 50" aria-hidden="true"><rect x="-25" y="-25" width="50" height="50" rx="14" fill="#80edc4"/><path d="M-6-13H-13V-6M6-13H13V-6M13 6V13H6M-13 6V13H-6M-6-6H6V6H-6Z" stroke="#0c2823" fill="none" stroke-width="3"/></svg>Reframe Capture</b><a href="https://github.com/Reframe-C/reframe-downloads/releases">Releases ↗</a></nav>
+<header><div><h1>From website<br>to editable<br>design.</h1><p>Capture a full website page from Chrome, edit its layers on your Mac and send the result to Figma.</p>
+<a id="download" href="https://github.com/Reframe-C/reframe-downloads/releases">Check releases ↗</a>
+<small id="status" role="status">macOS · Apple silicon and Intel</small></div><img alt="A website illustration becomes a selectable design layer" src="journey.svg"></header>
+<footer>Reframe Capture for Mac<a href="https://github.com/Reframe-C/reframe-downloads#installation">Installation guide ↗</a></footer></main>
+<script>
+const repo="Reframe-C/reframe-downloads",button=document.querySelector("#download"),note=document.querySelector("#status");
+fetch("https://api.github.com/repos/"+repo+"/releases/latest").then(async r=>{
+ if(r.status===404){note.textContent="The first public installer is being prepared.";return}
+ if(!r.ok)return;
+ const data=await r.json();
+ if(!data.assets?.some(a=>a.name==="Reframe-Capture.dmg"&&a.state==="uploaded"))return;
+ button.href="https://github.com/"+repo+"/releases/latest/download/Reframe-Capture.dmg";
+ button.textContent="Download for Mac ↓";
+ note.textContent=data.tag_name+" · Apple silicon and Intel";
+}).catch(()=>{});
+</script></html>
