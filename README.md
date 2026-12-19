@@ -6,11 +6,13 @@ Turn a website into editable layers on a local canvas, then send your work to Fi
 
 [Download the latest Mac installer](https://github.com/Reframe-C/reframe-downloads/releases/latest/download/Reframe-Capture.dmg). GitHub's automatic source archives contain this page only.
 
-## Before installing or upgrading to 0.39.0
+## Before installing or upgrading to 0.41.6
 
 **A Reframe license key and an internet connection are required for activation.** Each key covers one Mac for 21 days from first activation. If you already have a license, use the same Mac and connect once to migrate it. Upgrading does not extend your license. If you do not have a key, contact the person who invited you before upgrading.
 
 Reframe checks access at launch and every six hours while open. Offline access lasts up to 72 hours after the last successful check, within the original term. Your local projects remain on disk when access expires. Keep your key private.
+
+The Mac app includes Chrome extension 0.25.5. After upgrading, reload the unpacked extension in Chrome and check its version. For improved gallery and heading capture, use **Add as new** to keep earlier edits.
 
 ## Installation
 
