@@ -2,7 +2,7 @@
 <title>Privacy · Reframe Capture and Reframe Import</title>
 <style>body{max-width:680px;margin:6vh auto;padding:0 24px 64px;background:#151719;color:#cbd0d6;font:17px/1.65 system-ui}h1,h2{color:#fff;line-height:1.15;letter-spacing:-.035em}h2{margin-top:2em;font-size:22px}a{color:#86edc4}small{color:#afb9b9}</style>
 <a href="./">Reframe Capture</a>
-<h1>Privacy for Mac, Chrome and Figma</h1><small>Effective December 18, 2026</small>
+<h1>Privacy for Mac, Chrome and Figma</h1><small>Effective December 20, 2026</small>
 <p>Reframe Capture for Chrome turns a page you choose into a design capture. Reframe Import brings designs into a Figma file you choose. Reframe does not sell capture data, use it for advertising or send it to a Reframe cloud service.</p>
 <h2>When you activate Reframe for Mac</h2>
 <p>Reframe sends a hash of the invitation key and a hashed Mac identifier to reframe-api.accexafrica.com over HTTPS. The service stores the license binding, token hash, activation and verification times and revocation status. The Mac keeps an access token in Keychain. Reframe sends the token and hashed device identifier when checking access at launch and every six hours while open. These requests do not include project or capture content.</p>
@@ -11,6 +11,9 @@
 <h2>When you capture a page</h2>
 <p>The extension can scroll the page, inspect layout and styles, interact with menu controls, and read screenshots, text, images, fonts and interactive states. These actions may trigger site scripts and requests to the site and its asset providers. Captured material can contain personal or confidential information visible on the page. Only capture material you are allowed to use. Review the result and mask sensitive areas before sharing.</p>
 <p>The extension can deliver the capture to your local project or save a file on your computer. Delete unwanted captures from Reframe and separately remove exported files and copies. Removing the extension clears its local preferences but leaves project files and downloads in place.</p>
+<h2>When you use Sharingan or local MCP</h2>
+<p>Using an assistant is optional. Your connected provider receives your prompt, compatible conversation history and the context you approve. Depending on your choices, this can include layer geometry, styles, page names, text and a masked capture image. Review the context before sending. The provider’s data practices apply. You can clear local conversation history from the assistant.</p>
+<p>Local MCP clients can read project information within the access you grant. Text and editing have separate controls. A client may share information with its own provider. Only grant access to clients you trust.</p>
 <h2>When you import to Figma</h2>
 <p>Reframe Import checks for Reframe Capture on localhost port 47831. Pairing uses a one-time code and a temporary session. The plugin receives designs you send or files you select, checks fonts and creates layers after confirmation. It can inspect selected imported layers, verify editability and repair menu interactions. Transfer status and verification results can return to the Mac app. Close the plugin to end the session.</p>
 <p>Imported content is subject to Figma’s storage, version history and file sharing settings. Anyone with access to that file may see it. Remove unwanted designs in Figma and review sharing permissions. The signed Mac app checks GitHub Releases for updates.</p>
